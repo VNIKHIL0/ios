@@ -1,8 +1,20 @@
-# SubTrack
+<p align="center">
+  <img src="SubscriptionTracker/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="96" height="96" alt="SubTrack App Icon" />
+</p>
 
-**Your recurring payments, organized.**
+<h1 align="center">SubTrack</h1>
+
+<p align="center"><strong>Your recurring payments, organized.</strong></p>
 
 SubTrack is a native iOS application built with SwiftUI and a modular MVVM architecture to help you track recurring subscriptions, monitor active monthly spend, and stay ahead of upcoming renewals—protected by Face ID.
+
+---
+
+## Screenshots
+
+| Authentication | Overview Dashboard | Subscriptions List |
+| :---: | :---: | :---: |
+| <img src="screenshots/01-lock-screen.png" width="240" alt="Lock Screen" /> | <img src="screenshots/02-dashboard.png" width="240" alt="Dashboard" /> | <img src="screenshots/03-subscriptions.png" width="240" alt="Subscriptions List" /> |
 
 ---
 

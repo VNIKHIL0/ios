@@ -14,7 +14,7 @@ SubTrack is a native iOS application built with SwiftUI and a modular MVVM archi
 
 | Authentication | Overview Dashboard | Subscriptions List |
 | :---: | :---: | :---: |
-| <img src="screenshots/01-lock-screen.png" width="240" alt="Lock Screen" /> | <img src="screenshots/02-dashboard.png" width="240" alt="Dashboard" /> | <img src="screenshots/03-subscriptions.png" width="240" alt="Subscriptions List" /> |
+| <img src="images/01-lock-screen.png" width="240" alt="Lock Screen" /> | <img src="images/02-dashboard.png" width="240" alt="Dashboard" /> | <img src="images/03-subscriptions.png" width="240" alt="Subscriptions List" /> |
 
 ---
 

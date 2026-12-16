@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="SubscriptionTracker/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="96" height="96" alt="SubTrack App Icon" />
+  <img src="images/AppIcon.png" width="96" height="96" alt="SubTrack App Icon" />
 </p>
 
 <h1 align="center">SubTrack</h1>
